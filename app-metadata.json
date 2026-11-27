@@ -1,8 +1,8 @@
 {
   "name": "plugNmeet",
   "source": "https://www.plugnmeet.org/",
-  "docker_image": "mynaparrot/plugnmeet-etherpad:v2.0",
-  "version": "v2.0",
+  "docker_image": "mynaparrot/plugnmeet-etherpad@sha256:98eab72c2fa0bf7f316e97cff2b0cae46980b79b79501aa5e7943f0048285b98",
+  "version": "sha256-98eab72c",
   "repository": "https://github.com/waskevin/tnas-app-plugnmeet",
   "architectures": [
     "linux/amd64",

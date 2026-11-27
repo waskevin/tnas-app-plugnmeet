@@ -1,6 +1,6 @@
 services:
   plugnmeet:
-    image: mynaparrot/plugnmeet-etherpad:v2.0
+    image: mynaparrot/plugnmeet-etherpad@sha256:98eab72c2fa0bf7f316e97cff2b0cae46980b79b79501aa5e7943f0048285b98
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
