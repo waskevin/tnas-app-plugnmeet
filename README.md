@@ -45,7 +45,6 @@ docker run -d --name plugnmeet --restart unless-stopped -e TZ=Asia/Shanghai myna
 - 上游：https://www.plugnmeet.org/
 - 镜像：https://hub.docker.com/r/mynaparrot/plugnmeet-etherpad
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
